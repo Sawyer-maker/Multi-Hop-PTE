@@ -1,0 +1,5 @@
+model,dataset,scope,N,method,completion_flag,group_N,Hit@1,F1
+Qwen3-32B,webqsp,subset,1552,Relation,Present,37,59.46,45.55
+Qwen3-32B,webqsp,subset,1552,Relation,Absent,1515,84.29,71.84
+Qwen3-32B,cwq,subset,2831,Relation,Present,113,63.72,57.78
+Qwen3-32B,cwq,subset,2831,Relation,Absent,2718,60.38,57.16

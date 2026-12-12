@@ -1,0 +1,3 @@
+model,dataset,scope,N,method,Hit@1,F1
+Qwen3-8B,webqsp,subset,1552,ToG-2,63.66,42.54
+Qwen3-8B,webqsp,subset,1552,ToG,71.91,49.47

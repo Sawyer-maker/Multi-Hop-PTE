@@ -1,0 +1,9 @@
+model,dataset,scope,N,method,reference_model,reference_method,resamples,seed,relative_F1_change_pct,CI95_low_pct,CI95_high_pct,CI95_includes_zero
+DeepSeek-V4.1-Flash,webqsp,subset,1552,Relation,Qwen3-8B,Relation,10000,20261026,12.6,9.8,15.5,false
+DeepSeek-V4.1-Flash,cwq,subset,2831,Relation,Qwen3-8B,Relation,10000,20261026,32.9,29.4,36.7,false
+GLM-5.3-Flash,webqsp,subset,1552,Relation,Qwen3-8B,Relation,10000,20261026,12.9,10.3,15.7,false
+GLM-5.3-Flash,cwq,subset,2831,Relation,Qwen3-8B,Relation,10000,20261026,30.5,27.1,34.1,false
+Qwen3-8B,webqsp,subset,1552,Union,Qwen3-8B,Relation,10000,20261026,,,,true
+Qwen3-8B,cwq,subset,2831,Union,Qwen3-8B,Relation,10000,20261026,8.2,5.8,10.8,false
+Qwen3-32B,webqsp,subset,1552,Union,Qwen3-32B,Relation,10000,20261026,,,,true
+Qwen3-32B,cwq,subset,2831,Union,Qwen3-32B,Relation,10000,20261026,5.9,3.7,8.4,false

@@ -1,0 +1,3 @@
+dataset,all,subset,outside,retained_pct,outside_zero_hop,outside_gold_node_absent
+webqsp,1628,1552,76,95.33,5,71
+cwq,3531,2831,700,80.18,17,683

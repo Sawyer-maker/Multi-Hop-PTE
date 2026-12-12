@@ -1,0 +1,19 @@
+model,dataset,scope,N,method,timing,statistic,seconds_per_question
+Qwen3-8B,webqsp,subset,1552,PoG,online,median,3.08
+Qwen3-8B,webqsp,subset,1552,GoG,online,median,2.33
+Qwen3-8B,webqsp,subset,1552,ToG,online,median,15.82
+Qwen3-8B,webqsp,subset,1552,KARPA,online,median,38.19
+Qwen3-8B,webqsp,subset,1552,ReKG-MCTS,online,median,22.85
+Qwen3-8B,webqsp,subset,1552,Relation,online,median,4.13
+Qwen3-8B,webqsp,subset,1552,Union,online,median,15.89
+Qwen3-8B,webqsp,subset,1552,Path,online,median,17.07
+Qwen3-8B,cwq,subset,2831,PoG,online,median,4.02
+Qwen3-8B,cwq,subset,2831,GoG,online,median,4.01
+Qwen3-8B,cwq,subset,2831,ToG,online,median,29.20
+Qwen3-8B,cwq,subset,2831,KARPA,online,median,55.00
+Qwen3-8B,cwq,subset,2831,ReKG-MCTS,online,median,46.07
+Qwen3-8B,cwq,subset,2831,Relation,online,median,5.46
+Qwen3-8B,cwq,subset,2831,Union,online,median,18.92
+Qwen3-8B,cwq,subset,2831,Path,online,median,20.10
+Qwen3-8B,webqsp,all,1628,Relation,graph processing excluding scoring,mean,0.055
+Qwen3-8B,webqsp,all,1628,KARPA,graph processing excluding scoring,mean,0.560

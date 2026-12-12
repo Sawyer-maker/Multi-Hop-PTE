@@ -1,0 +1,4 @@
+-r requirements.txt
+sentence-transformers==5.4.1
+transformers==5.5.4
+accelerate==1.13.0

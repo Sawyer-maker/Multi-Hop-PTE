@@ -1,0 +1,60 @@
+{
+  "shared": {
+    "split": "test",
+    "reranker_model": "Qwen/Qwen3-Reranker-8B",
+    "reranker_batch_size": 768,
+    "initial_lookahead_hops": 2,
+    "max_expansion_seeds": 3,
+    "controller_max_rounds": 0,
+    "matched_path_limit": 100,
+    "final_alternative_path_limit": 0,
+    "final_answer_policy": "evidence_guard",
+    "kg_endpoint_fallback_limit": 3,
+    "context_char_budget": 12000,
+    "prefix_tree_compression": "compressed",
+    "first_hop_selection_mode": "relation_only",
+    "next_hop_selection_mode": "relation_only",
+    "next_hop_grouping": "relation_prefix",
+    "top_k_policy": "fixed",
+    "controller_expansion_policy": "legacy",
+    "llm_provider": "qwen_vllm",
+    "temperature": 0.0,
+    "request_seed": 2027,
+    "terminal_knowledge_samples": 3,
+    "terminal_knowledge_temperature": 0.3,
+    "icl_example_count": 0,
+    "max_tokens": 8192,
+    "response_format": "none",
+    "llm_thinking_mode": "disabled"
+  },
+  "runs": {
+    "webqsp_8b": {
+      "dataset_name": "RoG-webqsp",
+      "model_name": "Qwen/Qwen3-8B",
+      "first_hop_top_k": 16,
+      "second_hop_top_k": 3,
+      "max_depth": 2
+    },
+    "cwq_8b": {
+      "dataset_name": "RoG-cwq",
+      "model_name": "Qwen/Qwen3-8B",
+      "first_hop_top_k": 11,
+      "second_hop_top_k": 5,
+      "max_depth": 4
+    },
+    "webqsp_32b": {
+      "dataset_name": "RoG-webqsp",
+      "model_name": "Qwen/Qwen3-32B",
+      "first_hop_top_k": 18,
+      "second_hop_top_k": 5,
+      "max_depth": 2
+    },
+    "cwq_32b": {
+      "dataset_name": "RoG-cwq",
+      "model_name": "Qwen/Qwen3-32B",
+      "first_hop_top_k": 13,
+      "second_hop_top_k": 5,
+      "max_depth": 4
+    }
+  }
+}

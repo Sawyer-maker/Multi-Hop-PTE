@@ -1,0 +1,9 @@
+model,dataset,scope,N,method,exact_n,top1_not_exact_n,hit_not_top1_n,miss_n,exact_pct,top1_not_exact_pct,hit_not_top1_pct,miss_pct
+Qwen3-8B,webqsp,subset,1552,Relation,816,460,54,222,52.58,29.64,3.48,14.30
+Qwen3-8B,webqsp,all,1628,Relation,843,464,56,265,51.78,28.50,3.44,16.28
+Qwen3-8B,cwq,subset,2831,Relation,1244,424,145,1018,43.94,14.98,5.12,35.96
+Qwen3-8B,cwq,all,3531,Relation,1331,455,147,1598,37.69,12.89,4.16,45.26
+Qwen3-32B,webqsp,subset,1552,Relation,859,440,46,207,55.35,28.35,2.96,13.34
+Qwen3-32B,webqsp,all,1628,Relation,882,445,48,253,54.18,27.33,2.95,15.54
+Qwen3-32B,cwq,subset,2831,Relation,1341,372,139,979,47.37,13.14,4.91,34.58
+Qwen3-32B,cwq,all,3531,Relation,1461,424,153,1493,41.38,12.01,4.33,42.28

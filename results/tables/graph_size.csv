@@ -1,0 +1,13 @@
+dataset,scope,N,measure,raw_mean,deduplicated_mean,change_pct
+webqsp,all,1628,Nodes,1388.8,1388.8,0.0
+webqsp,all,1628,Triples,4227.5,3919.5,-7.3
+webqsp,all,1628,Relations,295.0,273.7,-7.2
+webqsp,all,1628,1-hop nodes,461.9,461.9,0.0
+webqsp,all,1628,1-hop triples,726.8,675.9,-7.0
+webqsp,all,1628,1-hop relations,78.0,73.4,-5.9
+cwq,all,3531,Nodes,1281.0,1281.0,0.0
+cwq,all,3531,Triples,4194.8,3852.5,-8.2
+cwq,all,3531,Relations,268.6,249.4,-7.2
+cwq,all,3531,1-hop nodes,328.3,328.3,0.0
+cwq,all,3531,1-hop triples,552.0,506.7,-8.2
+cwq,all,3531,1-hop relations,63.4,59.3,-6.5

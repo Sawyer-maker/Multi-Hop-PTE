@@ -1,0 +1,3 @@
+model,dataset,scope,N,method,rejected_unmatched_path_proposals,questions_with_rejected_unmatched_path_proposals,questions_with_additional_expansion_round,questions_with_first_hop_recovery
+Qwen3-32B,webqsp,subset,1552,Relation,203,120,0,14
+Qwen3-32B,cwq,subset,2831,Relation,1000,668,1107,336
